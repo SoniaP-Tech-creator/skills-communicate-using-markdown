@@ -1,37 +1,94 @@
+# My Markdown Notes
 
-<div align="center">
+I practiced Markdown with GitHub Skills, and here's my understanding.
 
-# 🎉 Congratulations SoniaP-Tech-creator! 🎉
+Tip: on GitHub, click the **Preview** tab before you commit to see how your Markdown will look.
 
-<img src="https://octodex.github.com/images/welcometocat.png" height="200px" />
+## Headings
 
-### 🌟 You've successfully completed the exercise! 🌟
+Headings give your page a structure, like a title and sections. The more `#` symbols you use, the smaller the heading gets.
 
-## 🚀 Share Your Success!
+```markdown
+# Big heading
+## Smaller heading
+### Even smaller
+```
 
-**Show off your new skills and inspire others!**
+Always leave a space after the last `#`, or it won't work.
 
-<a href="https://twitter.com/intent/tweet?text=I%20just%20completed%20the%20%22Communicate%20using%20Markdown%22%20GitHub%20Skills%20hands-on%20exercise!%20%F0%9F%8E%89%0A%0Ahttps%3A%2F%2Fgithub.com%2FSoniaP-Tech-creator%2Fskills-communicate-using-markdown%0A%0A%23GitHubSkills%20%23OpenSource%20%23GitHubLearn%0A" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Share%20on%20X-1da1f2?style=for-the-badge&logo=x&logoColor=white" alt="Share on X" />
-</a>
-<a href="https://bsky.app/intent/compose?text=I%20just%20completed%20the%20%22Communicate%20using%20Markdown%22%20GitHub%20Skills%20hands-on%20exercise!%20%F0%9F%8E%89%0A%0Ahttps%3A%2F%2Fgithub.com%2FSoniaP-Tech-creator%2Fskills-communicate-using-markdown%0A%0A%23GitHubSkills%20%23OpenSource%20%23GitHubLearn%0A" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Share%20on%20Bluesky-0085ff?style=for-the-badge&logo=bluesky&logoColor=white" alt="Share on Bluesky" />
-</a>
-<a href="https://www.linkedin.com/feed/?shareActive=true&text=I%20just%20completed%20the%20%22Communicate%20using%20Markdown%22%20GitHub%20Skills%20hands-on%20exercise!%20%F0%9F%8E%89%0A%0Ahttps%3A%2F%2Fgithub.com%2FSoniaP-Tech-creator%2Fskills-communicate-using-markdown%0A%0A%23GitHubSkills%20%23OpenSource%20%23GitHubLearn%0A" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Share%20on%20LinkedIn-0077b5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Share on LinkedIn" />
-</a>
+## Bold and italic
 
-### 🎯 What's Next?
-**Keep the momentum going!**
+Use these to make important words stand out. Bold is for strong emphasis, italic for a lighter touch.
 
-[![](https://img.shields.io/badge/Return%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/SoniaP-Tech-creator/skills-communicate-using-markdown/issues/1)
-[![GitHub Skills](https://img.shields.io/badge/Explore%20GitHub%20Skills-000000?style=for-the-badge&logo=github&logoColor=white)](https://skills.github.com)
+```markdown
+**bold**
+*italic*
+```
 
-*There's no better way to learn than building things!* 🚀
+## Lists
 
-</div>
+Lists keep related things together so they're easy to scan. Use bullets when the order doesn't matter, and numbers when it does, like steps.
 
----
+```markdown
+- Python
+- Git and GitHub
+- CustomTkinter
 
-&copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
+1. Make a branch
+2. Commit a change
+3. Open a pull request
+```
 
+A dash makes a bullet. A number and a dot makes a numbered list.
+
+## Links
+
+Links let readers click through to another page. This is the part I found hardest: square brackets hold the words people see, round brackets hold the address, and there is no space between them.
+
+```markdown
+[My GitHub profile](https://github.com/SoniaP-Tech-creator)
+```
+
+## Code
+
+Code formatting shows code exactly as typed, in a different font, so it's easy to tell apart from normal text. Wrap a short bit in single backticks, like `print("hello")`. For a bigger piece, use a block: three backticks above and below, with the language after the first three so it gets colored.
+
+````markdown
+```python
+print("Hello, world!")
+```
+````
+
+## Tables
+
+Tables organise information in rows and columns, which is handy for comparing things side by side. The row of dashes under the first row is what makes it a table.
+
+```markdown
+| Project                  | Built with    |
+|--------------------------|---------------|
+| Movie booking calculator | CustomTkinter |
+```
+
+## Task lists
+
+Task lists are checklists. A filled box `[x]` means done, and an empty one `[ ]` means still to do. They're good for tracking progress.
+
+```markdown
+- [x] Finished GitHub Skills: Introduction to GitHub
+- [x] Made my profile README
+- [ ] First open source contribution
+```
+
+## Mistakes I made
+
+Knowing the common slip-ups saves time, so here are mine:
+
+- Forgetting the space after `#` in a heading.
+- Putting a space between `]` and `(` in a link.
+- Leaving out `https://` at the start of a web address.
+- Pressing Enter once and expecting a new paragraph. Leave a blank line instead.
+
+## Keep learning
+
+- [GitHub Skills](https://skills.github.com)
+- [GitHub Docs: Basic writing and formatting syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
